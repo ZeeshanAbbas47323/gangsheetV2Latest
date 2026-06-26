@@ -52,6 +52,9 @@ export default function HistoryPage() {
           <p className="text-xs text-gray-500">Your exports from the last 7 days</p>
         </div>
         <div className="flex items-center gap-3 text-xs">
+          <Link href="/" className="text-gray-400 hover:text-white">
+            ← Home
+          </Link>
           <Link href="/builder" className="text-gray-400 hover:text-white">
             ← Builder
           </Link>
